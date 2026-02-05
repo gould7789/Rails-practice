@@ -1,0 +1,24 @@
+<% content_for :title, "New post" %>
+
+<h1>New post</h1>
+
+<%= form_with model: @post do |f| %>
+    <div>
+      <%= f.label :title, style: "display: block" %>
+      <%= f.text_field :title,
+      class: "form-control",
+      style: "width: 30%" %>
+    </div>
+
+    <div>
+      <%= f.label :body, style: "display: block" %>
+
+      <%= f.text_area :body,
+      class: "post-new",
+      placeholder: "내용을 입력해주세요." %>
+    </div>
+
+    <div>
+      <%= f.submit %>
+    </div>
+<% end %>

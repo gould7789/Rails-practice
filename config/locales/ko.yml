@@ -1,0 +1,11 @@
+# config/locales/ja.yml
+ko:
+  activerecord:
+    attributes:
+      post:
+        title: "제목"
+        body: "내용"
+  errors:
+    format: "%{attribute}%{message}"
+    messages:
+      blank: "을(를) 입력해주세요"

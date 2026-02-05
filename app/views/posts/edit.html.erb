@@ -1,0 +1,29 @@
+<% content_for :title, "Editing post" %>
+
+<h1>Editing post</h1>
+
+<%= form_with model: @post do |f| %>
+    <div>
+      <%= f.label :title, style: "display: block" %>
+      <%= f.text_field :title,
+      class: "form-control",
+      style: "width: 30%" %>
+    </div>
+
+    <div>
+      <%= f.label :body, style: "display: block" %>
+      <%= f.text_area :body,
+      class: "post-edit" %>
+    </div>
+
+    <div>
+      <%= f.submit %>
+    </div>
+<% end %>
+
+<br>
+
+<div>
+  <%= link_to "Show this post", @post %> |
+  <%= link_to "Back to posts", posts_path %>
+</div>
